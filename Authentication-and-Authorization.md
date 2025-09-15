@@ -20,7 +20,10 @@ User accounts can:
 - Change their username, affiliation and password
 - Create, modify, delete their datasets
 
-At first startup after installation, a default `admin` user is created with the following credentials:
+# Authentication
+
+At first startup a default `admin` user is created with the following credentials:
 - username: `admin`
 - password: `admin`
 
+Users can sign-up using the 
