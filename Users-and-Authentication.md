@@ -28,5 +28,5 @@ User accounts can:
 
 ERDDAP-CMS provides two authetication systems:
 
-- local DB-based authentication
-- OAuth 2.0 authetication
+- DB-based authentication
+- OAuth 2.0 authentication
