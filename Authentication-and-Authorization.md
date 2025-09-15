@@ -14,6 +14,10 @@ Admin accounts can:
 - Create, modify and delete all datasets of all users
 - See datasets XML configuration
 
+At first startup a default `admin` user is created with the following credentials:
+- username: `admin`
+- password: `admin`
+
 ## User
 User accounts can:
 
@@ -22,8 +26,7 @@ User accounts can:
 
 # Authentication
 
-At first startup a default `admin` user is created with the following credentials:
-- username: `admin`
-- password: `admin`
+ERDDAP-CMS provides two authetication systems:
 
-Users can sign-up using the 
+- local DB-based authentication
+- OAuth 2.0 authetication
