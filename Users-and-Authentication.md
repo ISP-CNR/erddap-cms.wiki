@@ -28,5 +28,5 @@ User accounts can:
 
 ERDDAP-CMS provides two authetication systems:
 
-- DB-based authentication
+- (DB-based authentication)[https://github.com/ISP-CNR/erddap-cms/wiki/DB%E2%80%90based-authentication]
 - OAuth 2.0 authentication
