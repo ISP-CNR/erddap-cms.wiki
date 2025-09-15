@@ -26,7 +26,7 @@ User accounts can:
 
 # Authentication
 
-ERDDAP-CMS provides two authetication systems:
+ERDDAP-CMS provides two authentication systems:
 
 - [Standard authentication](https://github.com/ISP-CNR/erddap-cms/wiki/Standard-authentication)
-- [OAuth 2.0 authentication](https://github.com/ISP-CNR/erddap-cms/wiki/OAuth-2.0-Authentication)
+- [OAuth 2.0](https://github.com/ISP-CNR/erddap-cms/wiki/OAuth-2.0-Authentication)
