@@ -8,3 +8,5 @@ ERDDAP-CMS is web-app that aims to simplify the usage and management of ERDDAP d
 - ISO 19139 (gmd prefix) metadata export fully compatibile with GeoNetwork Opensource
 - Management of user permissions on dataset
 - Management of Dataset files
+
+# [Users and Authentication]()
